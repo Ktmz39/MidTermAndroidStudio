@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "687811792412",
+    "project_id": "midtermappcurd",
+    "storage_bucket": "midtermappcurd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687811792412:android:b9e351bb382ec7546619d9",
+        "android_client_info": {
+          "package_name": "com.example.midtermappcurd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDPSSQiy_1K0AYrQGKH4yh9VmiAqHdPAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
